@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: tetris
-        image: shaikmustafa/paytm:movie:v1
+        image: shaikmustafa/mygame
         ports:
         - containerPort: 80   
 
